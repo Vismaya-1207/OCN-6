@@ -143,7 +143,8 @@ print(f"ASE Noise Power   : {ase_power[-1]:.2e} W")
 ```
 ## Output
 
-<img width="920" height="1515" alt="WhatsApp Image 2026-12-03 at 1 49 02 PM" src="https://github.com/user-attachments/assets/c0b5bc05-ba2c-4f3a-b0b6-6f9adde4de81" />
+<img width="920" height="1467" alt="WhatsApp Image 2026-12-03 at 1 53 27 PM" src="https://github.com/user-attachments/assets/194d8f4b-7af4-4ed8-bf32-02b648977dad" />
+
 
 
 <img width="609" height="393" alt="image" src="https://github.com/user-attachments/assets/e09de393-a25d-4bf0-8f5c-1e690f0ac66d" />
